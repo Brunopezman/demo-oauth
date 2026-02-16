@@ -25,7 +25,7 @@ To ensure all security contexts and discovery endpoints are available, start the
 Since the flow is fully functional, you can use Postman's built-in OAuth 2.0 helper to automate token retrieval and testing.
 
 ### 1. Configure the Request
-Create a new request to your Resource Server: `GET http://127.0.0.1:8081/your-endpoint`.
+Create a new request to your Resource Server: `GET http://127.0.0.1:8081/resources/user`.
 
 ### 2. Authorization Setup
 In the **Authorization** tab, select **Type: OAuth 2.0** and fill in the "Configure New Token" section:
